@@ -12,7 +12,7 @@ class CarroModel extends Model
     protected $returnType       = 'array';
     protected $useSoftDeletes   = false;
     protected $protectFields    = true;
-    protected $allowedFields    = [];
+    protected $allowedFields    = ['marca', 'modelo', 'motor', 'ano', 'valor'];
 
     protected bool $allowEmptyInserts = false;
     protected bool $updateOnlyChanged = true;
